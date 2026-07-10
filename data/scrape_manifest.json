@@ -1,0 +1,23 @@
+{
+  "captured_at": "2026-07-10T13:05:44+00:00",
+  "pages": [
+    {
+      "url": "https://www.gnani.ai/",
+      "slug": "home",
+      "title": "Gnani AI | The Frontier Voice AI Company",
+      "description": "Voice AI built for real-world enterprise scale. ASR, TTS, voice agents, speech analytics, and voice biometrics across 40+ languages. Trusted by 200+ global enterprises.",
+      "html_sha256": "98353ac3d7cf4bb9c8a4a29e3690d2f016d7267edd7c44f6781b7d49a016f5e0",
+      "markdown_chars": 10152,
+      "fetched_at": "2026-07-10T13:05:44+00:00"
+    },
+    {
+      "url": "https://www.gnani.ai/about-us",
+      "slug": "about-us",
+      "title": "About Gnani AI | The Frontier Voice AI Company",
+      "description": "The story behind Gnani \u2014 from 14M+ hours of voice training data to #1 on global agentic benchmarks. Built for every language and every environment.",
+      "html_sha256": "0e10d9387678397439d43b6ee0d8aa3010ed2b9e102dd2b2d520a0e985500ed6",
+      "markdown_chars": 5087,
+      "fetched_at": "2026-07-10T13:05:44+00:00"
+    }
+  ]
+}

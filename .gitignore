@@ -1,0 +1,19 @@
+# Environments and secrets
+.env
+.venv/
+venv/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Raw scrape snapshots (regenerable; keep the curated knowledge base)
+data/raw/
+
+# OS / editor noise
+.DS_Store
+.vscode/
+.idea/
